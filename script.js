@@ -343,7 +343,7 @@ function launchConfetti() {
 }
 
 // Countdown Timer
-const targetDate = new Date("2027-01-01T19:00:00+05:30").getTime() // 7:00 PM India time;
+const targetDate = new Date("2027-01-01T18:30:00+05:30").getTime() // 6:30 PM India time;
 
 function updateCountdown() {
     const now = new Date().getTime();
